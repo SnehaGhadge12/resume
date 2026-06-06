@@ -1,0 +1,13 @@
+{
+  "name": "sneha-ghadge-resume",
+  "version": "1.0.0",
+  "description": "Premium resume portfolio site for Sneha Ghadge",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000 -c-1"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
